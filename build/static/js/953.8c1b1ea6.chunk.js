@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkemilus=self.webpackChunkemilus||[]).push([[953],{7953:function(e,n,t){t.r(n),t.d(n,{DefaultDashboard:function(){return i}});t(9867);var s=t(2834),i=function(){return(0,s.jsx)("div",{style:{display:"flex",alignItems:"center",justifyContent:"center",height:"50vh"},children:(0,s.jsx)("img",{src:"/admin/img/nndsplogo.png",alt:"Logo"})})};n.default=i}}]);
+//# sourceMappingURL=953.8c1b1ea6.chunk.js.map
